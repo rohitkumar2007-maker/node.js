@@ -133,8 +133,63 @@
 
 
 
-let n=1,sum=0;
-for(n<=100;n++;){
-    sum+=n;
-    console.log(sum);
+// let n=1,sum=0;
+// for(n<=100;n++;){
+//     sum+=n;
+//     console.log(sum);
+
+
+// }
+
+
+
+
+// document.title="Hello";
+// a=10;
+// let txt=a>10?"Hello":"Bye";
+// console.log(txt);
+
+
+
+// let ele = document.getElementById('demo');
+// let txt ="";
+// let num=1;
+// for(let i=1;i<=5;i++){
+//     for(let j=1;j<=i;j++){
+//         txt += num;
+//         num++;
+//     }
+//     txt += "<br>"
+// }
+// ele.innerHTML = txt;
+
+
+
+// let std={
+//     name:"Mohan",
+//     cls:12,
+//     hindi:45,
+//     emg:76,
+//     isActive:true,
+//     courses:["DSA","WEB"],
+//     address:{
+//         houseNo:23,
+//         street:"near post office"
+//     }
+// };
+// console.log(std.address.street);
+
+
+
+function add(a,b){
+    console.log(a+b);
 }
+
+// let num = add(4,5);
+// console.log(num);
+
+
+
+// let add = (a,b)=>a+b;
+// let num = add(5,4);
+// console.log(num);
